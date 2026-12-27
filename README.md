@@ -2,7 +2,7 @@
 
 مجموعة منتقاة ومفحوصة تلقائياً من أفضل **تطبيقات أندرويد مفتوحة المصدر بدون إعلانات**، جاهزة للاستيراد بضغطة واحدة داخل **[Obtainium](https://github.com/ImranR98/Obtainium)** لتحديث كل برامجك مباشرة من GitHub، مع ملف اشتراكات أخبار وتقنية (**OPML**) جاهز لتطبيق **ReadYou**، وقسم مستقل لأفضل **برامج الويندوز والكمبيوتر**.
 
-- **آخر تحديث وفحص تلقائي (UTC):** `2026-12-27 16:25:39 UTC`
+- **آخر تحديث وفحص تلقائي (UTC):** `2026-12-27 20:27:56 UTC`
 - **إجمالي تطبيقات أندرويد الجاهزة (بملفات APK نشطة):** `54`
 - **برامج الكمبيوتر / الخدمات الذاتية:** `15`
 - **حزمة كل تطبيقات أندرويد لـ Obtainium:** `https://raw.githubusercontent.com/pirlokhaled/my-foss-apps/main/obtainium/all-apps.txt`
@@ -35,15 +35,20 @@
 
 ## اشتراكات الأخبار والتقنية والذكاء الاصطناعي (ReadYou RSS)
 
-ملف OPML 2.0 جاهز يضم **17 مصدراً** (أخبار وتقنية عربية + ذكاء اصطناعي وتقنية عالمية + تنبيهات إصدارات أهم التطبيقات):
+ملفان بصيغة OPML 2.0 جاهزان للاستيراد داخل **ReadYou** (كل الروابط مفحوصة وتعمل مباشرة بدون مواقع فبركة):
 
-```text
-https://raw.githubusercontent.com/pirlokhaled/my-foss-apps/main/feeds/khaled-rss.opml
-```
+- **الأخبار الموثوقة فقط (40 مصدراً — مصرية، إماراتية وخليجية، إذاعات دولية، وصحف عالمية وسياسية):**
+  ```text
+  https://raw.githubusercontent.com/pirlokhaled/my-foss-apps/main/feeds/khaled-news.opml
+  ```
+- **الملف الشامل (54 مصدراً — كل الأخبار بالأعلى + التقنية والذكاء الاصطناعي + تنبيهات إصدارات التطبيقات):**
+  ```text
+  https://raw.githubusercontent.com/pirlokhaled/my-foss-apps/main/feeds/khaled-rss.opml
+  ```
 
 1. ثبّت تطبيق **ReadYou** من الحزمة بالأعلى.
-2. حمّل ملف `khaled-rss.opml` على هاتفك.
-3. من داخل ReadYou افتح **Settings ← Import ← Import OPML** واختر الملف.
+2. افتح أحد الرابطين في المتصفح واحفظ الملف على هاتفك (`.opml`).
+3. من داخل ReadYou افتح **الإعدادات ← استيراد ← استيراد OPML** واختر الملف.
 
 ---
 
@@ -57,11 +62,11 @@ https://raw.githubusercontent.com/pirlokhaled/my-foss-apps/main/feeds/khaled-rss
 |---|---|---:|---:|---|
 | **[Cromite](https://github.com/uazo/cromite)** | متصفح Chrome سريع بمانع إعلانات مدمج وحماية للخصوصية (اختر `arm64_ChromePublic.apk`) | [`v153.0.8010.37-11507ac1061b5ea227806f5e84db5a57df6ccf6a`](https://github.com/uazo/cromite/releases/tag/v153.0.8010.37-11507ac1061b5ea227806f5e84db5a57df6ccf6a) | ⭐ 8.7k | [APK مباشر](https://github.com/uazo/cromite/releases/download/v153.0.8010.37-11507ac1061b5ea227806f5e84db5a57df6ccf6a/arm64_ChromePublic.apk) |
 | **[YTDLnis](https://github.com/deniscerri/ytdlnis)** | أقوى وأحدث تطبيق لتحميل الفيديو والصوت من كل المنصات مع قص الفيديو وقوائم التشغيل | [`v1.9.2`](https://github.com/deniscerri/ytdlnis/releases/tag/v1.9.2) | ⭐ 11.9k | [APK مباشر](https://github.com/deniscerri/ytdlnis/releases/download/v1.9.2/YTDLnis-1.9.2-arm64-v8a-release-github.apk) |
-| **[SD Maid SE](https://github.com/d4rken-org/sdmaid-se)** | أقوى منظّف مساحة حقيقي لأندرويد لإزالة مخلفات التطبيقات المحذوفة والملفات المكررة | [`v2.3.0-rc0`](https://github.com/d4rken-org/sdmaid-se/releases/tag/v2.3.0-rc0) | ⭐ 8.8k | [APK مباشر](https://github.com/d4rken-org/sdmaid-se/releases/download/v2.3.0-rc0/eu.darken.sdmse-v2.3.0-rc0-20300000-FOSS-RELEASE.apk) |
+| **[SD Maid SE](https://github.com/d4rken-org/sdmaid-se)** | أقوى منظّف مساحة حقيقي لأندرويد لإزالة مخلفات التطبيقات المحذوفة والملفات المكررة | [`v2.3.0-rc0`](https://github.com/d4rken-org/sdmaid-se/releases/tag/v2.3.0-rc0) | ⭐ 8.9k | [APK مباشر](https://github.com/d4rken-org/sdmaid-se/releases/download/v2.3.0-rc0/eu.darken.sdmse-v2.3.0-rc0-20300000-FOSS-RELEASE.apk) |
 | **[AB Download Manager](https://github.com/amir1376/ab-download-manager)** | بديل IDM مجاني ومفتوح المصدر لتسريع تحميل الملفات الكبيرة | [`v1.12.0`](https://github.com/amir1376/ab-download-manager/releases/tag/v1.12.0) | ⭐ 20.1k | [APK مباشر](https://github.com/amir1376/ab-download-manager/releases/download/v1.12.0/ABDownloadManager_1.12.0_android_universal.apk) |
 | **[Nova Video Player](https://github.com/nova-video-player/aos-AVP)** | مشغل أفلام ومسلسلات بدون إعلانات مع تحميل الترجمة العربية تلقائياً | [`v6.6.16`](https://github.com/nova-video-player/aos-AVP/releases/tag/v6.6.16) | ⭐ 4.9k | [APK مباشر](https://github.com/nova-video-player/aos-AVP/releases/download/v6.6.16/org.courville.nova-2678156-6.6.16-20261218.2236-arm64-v8a-release.apk) |
 | **[Next Player](https://github.com/anilbeesetti/nextplayer)** | مشغل فيديو محلي سريع ونظيف بدون إعلانات — بديل MX Player | [`v0.22.0`](https://github.com/anilbeesetti/nextplayer/releases/tag/v0.22.0) | ⭐ 5.1k | [APK مباشر](https://github.com/anilbeesetti/nextplayer/releases/download/v0.22.0/nextplayer-v0.22.0-arm64-v8a.apk) |
-| **[Aegis Authenticator](https://github.com/beemdevelopment/Aegis)** | أأمن تطبيق لمفاتيح التحقق الثنائي (2FA) مع نسخ احتياطي مشفّر | [`v3.4.3`](https://github.com/beemdevelopment/Aegis/releases/tag/v3.4.3) | ⭐ 13.9k | [APK مباشر](https://github.com/beemdevelopment/Aegis/releases/download/v3.4.3/aegis-v3.4.3.apk) |
+| **[Aegis Authenticator](https://github.com/beemdevelopment/Aegis)** | أأمن تطبيق لمفاتيح التحقق الثنائي (2FA) مع نسخ احتياطي مشفّر | [`v3.4.3`](https://github.com/beemdevelopment/Aegis/releases/tag/v3.4.3) | ⭐ 14.0k | [APK مباشر](https://github.com/beemdevelopment/Aegis/releases/download/v3.4.3/aegis-v3.4.3.apk) |
 | **[Cashew](https://github.com/jameskokoska/Cashew)** | تطبيق متميز لإدارة المصاريف والميزانية بدون إعلانات | [`5.3.4+396`](https://github.com/jameskokoska/Cashew/releases/tag/5.3.4%2B396) | ⭐ 4.9k | [APK مباشر](https://github.com/jameskokoska/Cashew/releases/download/5.3.4%2B396/app-release.apk) |
 | **[Syncthing-Fork](https://github.com/researchxxl/syncthing-android)** | مزامنة تلقائية للصور والملفات بين الموبايل والكمبيوتر عبر الواي فاي بدون سحابة | [`v2.2.0.2`](https://github.com/researchxxl/syncthing-android/releases/tag/v2.2.0.2) | ⭐ 3.7k | [APK مباشر](https://github.com/researchxxl/syncthing-android/releases/download/v2.2.0.2/com.github.catfriend1.syncthingfork_release_v2.2.0.2_arm64-v8a.apk) |
 | **[LibreTorrent](https://github.com/proninyaroslav/libretorrent)** | تطبيق تحميل ملفات تورنت مفتوح المصدر بدون إعلانات | [`4.2.1`](https://github.com/proninyaroslav/libretorrent/releases/tag/4.2.1) | ⭐ 4.2k | [APK مباشر](https://github.com/proninyaroslav/libretorrent/releases/download/4.2.1/LibreTorrent-4.2.1-arm64-v8a.apk) |
@@ -139,7 +144,7 @@ https://raw.githubusercontent.com/pirlokhaled/my-foss-apps/main/feeds/khaled-rss
 | **[Loop Habit Tracker](https://github.com/iSoron/uhabits)** | متتبع العادات اليومية بدون إعلانات ولا اشتراكات | [`v2.3.2`](https://github.com/iSoron/uhabits/releases/tag/v2.3.2) | ⭐ 10.6k | [APK مباشر](https://github.com/iSoron/uhabits/releases/download/v2.3.2/loop-2.3.2-release.apk) |
 | **[KOReader](https://github.com/koreader/koreader)** | قارئ كتب PDF و EPUB احترافي مع قص الهوامش والقواميس | [`v2026.07.1`](https://github.com/koreader/koreader/releases/tag/v2026.07.1) | ⭐ 32.1k | [APK مباشر](https://github.com/koreader/koreader/releases/download/v2026.07.1/koreader-android-arm64-v2026.07.1.apk) |
 | **[Librera Reader](https://github.com/foobnix/LibreraReader)** | قارئ كتب إلكترونية سهل وسريع يدعم العربية | [`10.3.1`](https://github.com/foobnix/LibreraReader/releases/tag/10.3.1) | ⭐ 5.2k | [APK مباشر](https://github.com/foobnix/LibreraReader/releases/download/10.3.1/Librera.Pro-10.3.1-mupdf-arm64.apk) |
-| **[Immich](https://github.com/immich-app/immich)** | تطبيق النسخ الاحتياطي التلقائي للصور (بديل Google Photos — يتصل بسيرفرك المنزلي) | [`v4.0.1`](https://github.com/immich-app/immich/releases/tag/v4.0.1) | ⭐ 124.4k | [APK مباشر](https://github.com/immich-app/immich/releases/download/v4.0.1/app-arm64-v8a-release.apk) |
+| **[Immich](https://github.com/immich-app/immich)** | تطبيق النسخ الاحتياطي التلقائي للصور (بديل Google Photos — يتصل بسيرفرك المنزلي) | [`v4.0.1`](https://github.com/immich-app/immich/releases/tag/v4.0.1) | ⭐ 124.5k | [APK مباشر](https://github.com/immich-app/immich/releases/download/v4.0.1/app-arm64-v8a-release.apk) |
 
 ---
 

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>Khaled Credible News — ReadYou</title>
+  </head>
+  <body>
+    <outline text="🇪🇬 أخبار مصرية موثوقة" title="🇪🇬 أخبار مصرية موثوقة">
+      <outline type="rss" text="المصري اليوم" title="المصري اليوم" xmlUrl="https://www.almasryalyoum.com/rss/rssfeeds" htmlUrl="https://www.almasryalyoum.com"/>
+      <outline type="rss" text="بوابة الأهرام" title="بوابة الأهرام" xmlUrl="https://news.google.com/rss/search?q=when:2d+site:gate.ahram.org.eg&amp;hl=ar&amp;gl=EG&amp;ceid=EG:ar" htmlUrl="https://gate.ahram.org.eg"/>
+      <outline type="rss" text="الشروق" title="الشروق" xmlUrl="https://news.google.com/rss/search?q=when:2d+site:shorouknews.com&amp;hl=ar&amp;gl=EG&amp;ceid=EG:ar" htmlUrl="https://www.shorouknews.com"/>
+      <outline type="rss" text="مدى مصر (عربي)" title="مدى مصر (عربي)" xmlUrl="https://www.madamasr.com/ar/feed/" htmlUrl="https://www.madamasr.com/ar/"/>
+      <outline type="rss" text="EnterpriseAM Egypt" title="EnterpriseAM Egypt" xmlUrl="https://enterpriseam.com/egypt/feed/" htmlUrl="https://enterpriseam.com/egypt/"/>
+      <outline type="rss" text="Daily News Egypt" title="Daily News Egypt" xmlUrl="https://www.dailynewsegypt.com/feed/" htmlUrl="https://www.dailynewsegypt.com"/>
+      <outline type="rss" text="Egypt Independent" title="Egypt Independent" xmlUrl="https://www.egyptindependent.com/feed/" htmlUrl="https://www.egyptindependent.com"/>
+      <outline type="rss" text="Reuters — Egypt" title="Reuters — Egypt" xmlUrl="https://news.google.com/rss/search?q=Egypt+when:2d+site:reuters.com&amp;hl=en&amp;gl=EG&amp;ceid=EG:en" htmlUrl="https://www.reuters.com/world/africa/egypt/"/>
+    </outline>
+    <outline text="🇦🇪 أخبار إماراتية وخليجية" title="🇦🇪 أخبار إماراتية وخليجية">
+      <outline type="rss" text="الإمارات اليوم" title="الإمارات اليوم" xmlUrl="https://news.google.com/rss/search?q=when:2d+site:emaratalyoum.com&amp;hl=ar&amp;gl=AE&amp;ceid=AE:ar" htmlUrl="https://www.emaratalyoum.com"/>
+      <outline type="rss" text="البيان" title="البيان" xmlUrl="https://news.google.com/rss/search?q=when:2d+site:albayan.ae&amp;hl=ar&amp;gl=AE&amp;ceid=AE:ar" htmlUrl="https://www.albayan.ae"/>
+      <outline type="rss" text="The National UAE" title="The National UAE" xmlUrl="https://www.thenationalnews.com/arc/outboundfeeds/rss/?outputType=xml" htmlUrl="https://www.thenationalnews.com"/>
+      <outline type="rss" text="Gulf News" title="Gulf News" xmlUrl="https://news.google.com/rss/search?q=when:2d+site:gulfnews.com&amp;hl=en&amp;gl=AE&amp;ceid=AE:en" htmlUrl="https://gulfnews.com"/>
+      <outline type="rss" text="Khaleej Times" title="Khaleej Times" xmlUrl="https://news.google.com/rss/search?q=when:2d+site:khaleejtimes.com&amp;hl=en&amp;gl=AE&amp;ceid=AE:en" htmlUrl="https://www.khaleejtimes.com"/>
+      <outline type="rss" text="EnterpriseAM UAE" title="EnterpriseAM UAE" xmlUrl="https://enterpriseam.com/uae/feed/" htmlUrl="https://enterpriseam.com/uae/"/>
+      <outline type="rss" text="سكاي نيوز عربية" title="سكاي نيوز عربية" xmlUrl="https://www.skynewsarabia.com/rss.xml" htmlUrl="https://www.skynewsarabia.com"/>
+      <outline type="rss" text="العربية" title="العربية" xmlUrl="https://news.google.com/rss/search?q=when:24h+site:alarabiya.net&amp;hl=ar&amp;gl=AE&amp;ceid=AE:ar" htmlUrl="https://www.alarabiya.net"/>
+      <outline type="rss" text="الشرق الأوسط" title="الشرق الأوسط" xmlUrl="https://aawsat.com/feed" htmlUrl="https://aawsat.com"/>
+    </outline>
+    <outline text="🌐 قنوات وإذاعات دولية (عربي)" title="🌐 قنوات وإذاعات دولية (عربي)">
+      <outline type="rss" text="BBC عربي" title="BBC عربي" xmlUrl="https://feeds.bbci.co.uk/arabic/rss.xml" htmlUrl="https://www.bbc.com/arabic"/>
+      <outline type="rss" text="DW عربية" title="DW عربية" xmlUrl="https://rss.dw.com/rdf/rss-ar-all" htmlUrl="https://www.dw.com/ar/"/>
+      <outline type="rss" text="فرانس 24 عربي" title="فرانس 24 عربي" xmlUrl="https://www.france24.com/ar/rss" htmlUrl="https://www.france24.com/ar/"/>
+      <outline type="rss" text="CNN بالعربية" title="CNN بالعربية" xmlUrl="https://arabic.cnn.com/api/v1/rss/rss.xml" htmlUrl="https://arabic.cnn.com"/>
+      <outline type="rss" text="الجزيرة نت" title="الجزيرة نت" xmlUrl="https://www.aljazeera.net/aljazeerarss/a7c186be-1baa-4bd4-9d80-a84db769f779/73d0e1b4-532f-45ef-b135-bfdff8b8cab9" htmlUrl="https://www.aljazeera.net"/>
+    </outline>
+    <outline text="🌍 الصحف العالمية والسياسة" title="🌍 الصحف العالمية والسياسة">
+      <outline type="rss" text="The New York Times — World" title="The New York Times — World" xmlUrl="https://rss.nytimes.com/services/xml/rss/nyt/World.xml" htmlUrl="https://www.nytimes.com/section/world"/>
+      <outline type="rss" text="The New York Times — Middle East" title="The New York Times — Middle East" xmlUrl="https://rss.nytimes.com/services/xml/rss/nyt/MiddleEast.xml" htmlUrl="https://www.nytimes.com/section/world/middleeast"/>
+      <outline type="rss" text="The Guardian — World" title="The Guardian — World" xmlUrl="https://www.theguardian.com/world/rss" htmlUrl="https://www.theguardian.com/world"/>
+      <outline type="rss" text="The Guardian — Middle East" title="The Guardian — Middle East" xmlUrl="https://www.theguardian.com/world/middleeast/rss" htmlUrl="https://www.theguardian.com/world/middleeast"/>
+      <outline type="rss" text="BBC News — World" title="BBC News — World" xmlUrl="https://feeds.bbci.co.uk/news/world/rss.xml" htmlUrl="https://www.bbc.com/news/world"/>
+      <outline type="rss" text="BBC News — Middle East" title="BBC News — Middle East" xmlUrl="https://feeds.bbci.co.uk/news/world/middle_east/rss.xml" htmlUrl="https://www.bbc.com/news/world/middle_east"/>
+      <outline type="rss" text="Reuters — World" title="Reuters — World" xmlUrl="https://news.google.com/rss/search?q=when:24h+site:reuters.com&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" htmlUrl="https://www.reuters.com/world/"/>
+      <outline type="rss" text="AP News — World" title="AP News — World" xmlUrl="https://news.google.com/rss/search?q=when:24h+site:apnews.com&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" htmlUrl="https://apnews.com/world-news"/>
+      <outline type="rss" text="The Washington Post — World" title="The Washington Post — World" xmlUrl="https://feeds.washingtonpost.com/rss/world" htmlUrl="https://www.washingtonpost.com/world/"/>
+      <outline type="rss" text="Financial Times — World" title="Financial Times — World" xmlUrl="https://www.ft.com/world?format=rss" htmlUrl="https://www.ft.com/world"/>
+      <outline type="rss" text="The Economist — International" title="The Economist — International" xmlUrl="https://www.economist.com/international/rss.xml" htmlUrl="https://www.economist.com/international"/>
+      <outline type="rss" text="The Economist — Middle East &amp; Africa" title="The Economist — Middle East &amp; Africa" xmlUrl="https://www.economist.com/middle-east-and-africa/rss.xml" htmlUrl="https://www.economist.com/middle-east-and-africa"/>
+      <outline type="rss" text="Foreign Policy" title="Foreign Policy" xmlUrl="https://foreignpolicy.com/feed/" htmlUrl="https://foreignpolicy.com"/>
+      <outline type="rss" text="Foreign Affairs" title="Foreign Affairs" xmlUrl="https://www.foreignaffairs.com/rss.xml" htmlUrl="https://www.foreignaffairs.com"/>
+      <outline type="rss" text="Al-Monitor" title="Al-Monitor" xmlUrl="https://www.al-monitor.com/rss" htmlUrl="https://www.al-monitor.com"/>
+      <outline type="rss" text="Al Jazeera English" title="Al Jazeera English" xmlUrl="https://www.aljazeera.com/xml/rss/all.xml" htmlUrl="https://www.aljazeera.com"/>
+      <outline type="rss" text="DW — World" title="DW — World" xmlUrl="https://rss.dw.com/rdf/rss-en-world" htmlUrl="https://www.dw.com/en/"/>
+      <outline type="rss" text="France 24 — World" title="France 24 — World" xmlUrl="https://www.france24.com/en/rss" htmlUrl="https://www.france24.com/en/"/>
+    </outline>
+  </body>
+</opml>
