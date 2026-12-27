@@ -238,6 +238,7 @@ def write_url_list(path: Path, repos: list[str]) -> None:
 def render_readme(
     installer: AppResult,
     categories: list[dict],
+    windows_tools: list[dict],
     results_by_repo: dict[str, AppResult],
     updated_at: str,
     total_valid: int,
@@ -293,13 +294,40 @@ def render_readme(
 
     all_sections = "\n\n---\n\n".join(sections)
 
+    win_rows: list[str] = []
+    for entry in windows_tools:
+        res = results_by_repo.get(entry["repo"])
+        if not res or res.archived:
+            continue
+        repo_link = f"[{res.name}](https://github.com/{res.repo})"
+        ver_link = (
+            f"[`{res.tag}`]({res.release_url})"
+            if res.tag and res.release_url
+            else f"[الإصدارات](https://github.com/{res.repo}/releases)"
+        )
+        stars_str = f"⭐ {format_stars(res.stars)}" if res.stars else "—"
+        win_rows.append(f"| **{repo_link}** | {res.arabic_desc} | {ver_link} | {stars_str} |")
+
+    win_section = ""
+    if win_rows:
+        win_section = (
+            "\n---\n\n"
+            "## برامج الكمبيوتر والـ Windows والخدمات الذاتية\n\n"
+            "> هذه القائمة مخصصة للكمبيوتر والسيرفرات المنزلية (ليست مضافة في ملفات `obtainium/*.txt` الخاصة بأندرويد).\n\n"
+            "| البرنامج | الوصف | آخر إصدار | النجوم |\n"
+            "|---|---|---:|---:|\n"
+            + "\n".join(win_rows)
+            + "\n"
+        )
+
     return f"""# My FOSS Android Apps (`my-foss-apps`)
 
-مجموعة منتقاة ومفحوصة تلقائياً من أفضل **تطبيقات أندرويد مفتوحة المصدر بدون إعلانات**، جاهزة للاستيراد بضغطة واحدة داخل **[Obtainium](https://github.com/ImranR98/Obtainium)** لتحديث كل برامجك مباشرة من GitHub، مع ملف اشتراكات أخبار وتقنية (**OPML**) جاهز لتطبيق **ReadYou**.
+مجموعة منتقاة ومفحوصة تلقائياً من أفضل **تطبيقات أندرويد مفتوحة المصدر بدون إعلانات**، جاهزة للاستيراد بضغطة واحدة داخل **[Obtainium](https://github.com/ImranR98/Obtainium)** لتحديث كل برامجك مباشرة من GitHub، مع ملف اشتراكات أخبار وتقنية (**OPML**) جاهز لتطبيق **ReadYou**، وقسم مستقل لأفضل **برامج الويندوز والكمبيوتر**.
 
 - **آخر تحديث وفحص تلقائي (UTC):** `{updated_at}`
-- **إجمالي التطبيقات الجاهزة (بملفات APK نشطة):** `{total_valid}`
-- **حزمة كل التطبيقات لـ Obtainium:** `{RAW_BASE}/obtainium/all-apps.txt`
+- **إجمالي تطبيقات أندرويد الجاهزة (بملفات APK نشطة):** `{total_valid}`
+- **برامج الكمبيوتر / الخدمات الذاتية:** `{len(win_rows)}`
+- **حزمة كل تطبيقات أندرويد لـ Obtainium:** `{RAW_BASE}/obtainium/all-apps.txt`
 - **ملف الأخبار والتحديثات لـ ReadYou:** `{RAW_BASE}/feeds/khaled-rss.opml`
 
 ---
@@ -315,6 +343,8 @@ def render_readme(
 1. افتح الرابط الخام للحزمة التي تريدها واحفظها كملف نصي (`.txt`) أو انسخ الروابط:
    - **الكل ({total_valid} تطبيق):** `{RAW_BASE}/obtainium/all-apps.txt`
    - **التطبيقات العملية اليومية القوية (10 تطبيقات):** `{RAW_BASE}/obtainium/power-tools.txt`
+   - **الخرائط والرحلات والأمان والكتب (8 تطبيقات):** `{RAW_BASE}/obtainium/travel-lifestyle-security.txt`
+   - **الشطرنج وتطبيقات S26 Ultra وقلم S Pen (7 تطبيقات):** `{RAW_BASE}/obtainium/chess-and-s26-ultra.txt`
    - **يوتيوب بدون إعلانات والميديا فقط:** `{RAW_BASE}/obtainium/youtube-and-media.txt`
    - **الأساسيات وحظر الإعلانات فقط:** `{RAW_BASE}/obtainium/essentials.txt`
    - **القرآن والذكاء الاصطناعي والألعاب فقط:** `{RAW_BASE}/obtainium/quran-ai-games.txt`
@@ -338,15 +368,15 @@ def render_readme(
 
 ---
 
-## قائمة التطبيقات (محدّثة أسبوعياً عبر GitHub Actions)
+## قائمة تطبيقات أندرويد (محدّثة أسبوعياً عبر GitHub Actions)
 
 {all_sections}
-
+{win_section}
 ---
 
 ## English Summary
 
-Curated open-source, ad-free Android app bundles formatted as pure newline-separated GitHub URL lists for **Obtainium** (`obtainium/*.txt`), plus a ready-to-import **OPML 2.0** feed pack for **ReadYou** (`feeds/khaled-rss.opml`). Versions, star counts, and direct `.apk` links are refreshed weekly via GitHub Actions.
+Curated open-source, ad-free Android app bundles formatted as pure newline-separated GitHub URL lists for **Obtainium** (`obtainium/*.txt`), a ready-to-import **OPML 2.0** feed pack for **ReadYou** (`feeds/khaled-rss.opml`), plus a separate **Windows / PC / Self-Hosted** tools table (not included in Obtainium lists). Versions, star counts, and direct links are refreshed weekly via GitHub Actions.
 """
 
 
@@ -357,9 +387,14 @@ def main() -> int:
 
     installer_entry = config["installer"]
     categories = config["categories"]
+    windows_tools = config.get("windows_tools", [])
+    win_repos = {e["repo"] for e in windows_tools}
+
     all_entries = [installer_entry]
     for cat in categories:
         all_entries.extend(cat["apps"])
+    for wt in windows_tools:
+        all_entries.append({**wt, "category": "windows"})
 
     results_by_repo: dict[str, AppResult] = {}
     with ThreadPoolExecutor(max_workers=MAX_WORKERS) as executor:
@@ -371,11 +406,18 @@ def main() -> int:
             repo = futures[fut]
             res = fut.result()
             results_by_repo[repo] = res
-            status = (
-                f"OK {res.tag} ({res.apk_count} apk, {res.stars} stars)"
-                if res.is_valid_bundle_entry
-                else f"SKIP ({res.error or ('archived' if res.archived else 'no apk')})"
-            )
+            if repo in win_repos:
+                status = (
+                    f"WIN OK {res.tag or 'no-release'} ({res.stars} stars)"
+                    if not res.archived and res.stars > 0
+                    else f"WIN SKIP ({res.error or 'archived'})"
+                )
+            else:
+                status = (
+                    f"OK {res.tag} ({res.apk_count} apk, {res.stars} stars)"
+                    if res.is_valid_bundle_entry
+                    else f"SKIP ({res.error or ('archived' if res.archived else 'no apk')})"
+                )
             print(f"[info] {repo}: {status}")
 
     installer_res = results_by_repo[installer_entry["repo"]]
@@ -402,10 +444,13 @@ def main() -> int:
     write_url_list(obtainium_dir / "all-apps.txt", all_valid_repos)
 
     updated_at = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S UTC")
-    readme = render_readme(installer_res, categories, results_by_repo, updated_at, len(all_valid_repos))
+    readme = render_readme(installer_res, categories, windows_tools, results_by_repo, updated_at, len(all_valid_repos))
     (repo_root / "README.md").write_text(readme, encoding="utf-8")
 
-    print(f"[ok] wrote {len(all_valid_repos)} valid apps across {len(categories)} bundles")
+    print(
+        f"[ok] wrote {len(all_valid_repos)} valid Android apps across {len(categories)} bundles "
+        f"(+ {len(windows_tools)} Windows/PC tools in README)"
+    )
     return 0
 
 

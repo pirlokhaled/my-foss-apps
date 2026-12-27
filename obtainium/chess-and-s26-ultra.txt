@@ -1,0 +1,7 @@
+https://github.com/lichess-org/mobile
+https://github.com/Dash1971/maia-chess-android
+https://github.com/saber-notes/saber
+https://github.com/LinwoodDev/Butterfly
+https://github.com/brunodev85/winlator
+https://github.com/moonlight-stream/moonlight-android
+https://github.com/termux/termux-app

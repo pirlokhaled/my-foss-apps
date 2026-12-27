@@ -306,6 +306,217 @@
           "english_desc": "Popular ad-free roguelike dungeon crawler."
         }
       ]
+    },
+    {
+      "id": "travel-lifestyle-security",
+      "title_ar": "الخرائط والرحلات والأمان والكتب",
+      "title_en": "Maps, Travel, Security & Reading",
+      "apps": [
+        {
+          "repo": "organicmaps/organicmaps",
+          "name": "Organic Maps",
+          "category": "travel-lifestyle-security",
+          "arabic_desc": "خرائط وملاحة GPS أوفلاين 100% بدون إنترنت ولا إعلانات ولا تتبع",
+          "english_desc": "Offline GPS maps and navigation based on OpenStreetMap with zero ads."
+        },
+        {
+          "repo": "kylecorry31/Trail-Sense",
+          "name": "Trail Sense",
+          "category": "travel-lifestyle-security",
+          "arabic_desc": "أدوات الرحلات والبوصلة والبارومتر والميزان أوفلاين (يستغل حساسات S26 Ultra)",
+          "english_desc": "Offline travel/hiking multi-tool using device sensors (compass, barometer, level)."
+        },
+        {
+          "repo": "bitwarden/android",
+          "name": "Bitwarden",
+          "category": "travel-lifestyle-security",
+          "arabic_desc": "مدير كلمات المرور المشفّر مفتوح المصدر (الأأمن بدلاً من Google Password Manager)",
+          "english_desc": "Open-source zero-knowledge password manager for Android and desktop."
+        },
+        {
+          "repo": "CatimaLoyalty/Android",
+          "name": "Catima",
+          "category": "travel-lifestyle-security",
+          "arabic_desc": "محفظة بطاقات الولاء والخصومات والباركودات بدون إعلانات",
+          "english_desc": "Ad-free loyalty card, membership, and barcode wallet."
+        },
+        {
+          "repo": "iSoron/uhabits",
+          "name": "Loop Habit Tracker",
+          "category": "travel-lifestyle-security",
+          "arabic_desc": "متتبع العادات اليومية بدون إعلانات ولا اشتراكات",
+          "english_desc": "Clean open-source daily habit tracker."
+        },
+        {
+          "repo": "koreader/koreader",
+          "name": "KOReader",
+          "category": "travel-lifestyle-security",
+          "arabic_desc": "قارئ كتب PDF و EPUB احترافي مع قص الهوامش والقواميس",
+          "english_desc": "Pro ebook/PDF reader with auto-crop margins and dictionaries."
+        },
+        {
+          "repo": "foobnix/LibreraReader",
+          "name": "Librera Reader",
+          "category": "travel-lifestyle-security",
+          "arabic_desc": "قارئ كتب إلكترونية سهل وسريع يدعم العربية",
+          "english_desc": "Fast open-source ebook reader with Arabic/RTL support."
+        },
+        {
+          "repo": "immich-app/immich",
+          "name": "Immich",
+          "category": "travel-lifestyle-security",
+          "arabic_desc": "تطبيق النسخ الاحتياطي التلقائي للصور (بديل Google Photos — يتصل بسيرفرك المنزلي)",
+          "english_desc": "Self-hosted Google Photos replacement mobile client."
+        }
+      ]
+    },
+    {
+      "id": "chess-and-s26-ultra",
+      "title_ar": "الشطرنج وتطبيقات S26 Ultra وقلم S Pen",
+      "title_en": "Chess & Samsung S26 Ultra / S Pen",
+      "apps": [
+        {
+          "repo": "lichess-org/mobile",
+          "name": "Lichess",
+          "category": "chess-and-s26-ultra",
+          "arabic_desc": "أقوى تطبيق شطرنج مجاني 100% مع Stockfish 19 وألغاز بلا حدود",
+          "english_desc": "Free ad-free Lichess mobile app with Stockfish 19 analysis and unlimited puzzles."
+        },
+        {
+          "repo": "Dash1971/maia-chess-android",
+          "name": "Maia Chess",
+          "category": "chess-and-s26-ultra",
+          "arabic_desc": "تدريب شطرنج أوفلاين ضد محرك Maia-3 البشري مع تحليل PGN",
+          "english_desc": "Offline chess training against human-like Maia-3 engine."
+        },
+        {
+          "repo": "saber-notes/saber",
+          "name": "Saber",
+          "category": "chess-and-s26-ultra",
+          "arabic_desc": "الكتابة اليدوية بقلم S Pen والشرح على ملفات PDF",
+          "english_desc": "Open-source handwriting notes app built for styluses like S Pen."
+        },
+        {
+          "repo": "LinwoodDev/Butterfly",
+          "name": "Butterfly",
+          "category": "chess-and-s26-ultra",
+          "arabic_desc": "سبورة لا نهائية (Infinite Canvas) لقلم S Pen",
+          "english_desc": "Minimalistic infinite-canvas note-taking app for S Pen."
+        },
+        {
+          "repo": "brunodev85/winlator",
+          "name": "Winlator",
+          "category": "chess-and-s26-ultra",
+          "arabic_desc": "تشغيل برامج وألعاب Windows على معالج S26 Ultra",
+          "english_desc": "Run Windows apps and games via Wine/Box64 on Android."
+        },
+        {
+          "repo": "moonlight-stream/moonlight-android",
+          "name": "Moonlight",
+          "category": "chess-and-s26-ultra",
+          "arabic_desc": "بث ألعاب الكمبيوتر لـ S26 Ultra بسرعة 120Hz HDR",
+          "english_desc": "Stream PC games to S26 Ultra at up to 120Hz HDR."
+        },
+        {
+          "repo": "termux/termux-app",
+          "name": "Termux",
+          "category": "chess-and-s26-ultra",
+          "arabic_desc": "بيئة Linux كاملة على هاتفك (ممتازة مع Samsung DeX)",
+          "english_desc": "Full Linux terminal environment on Android, great with DeX."
+        }
+      ]
+    }
+  ],
+  "windows_tools": [
+    {
+      "repo": "microsoft/PowerToys",
+      "name": "Microsoft PowerToys",
+      "arabic_desc": "إضافات خارقة لويندوز: OCR فوري، تقسيم الشاشة، بحث سريع، تغيير حجم الصور",
+      "english_desc": "Official Microsoft utilities to supercharge Windows productivity."
+    },
+    {
+      "repo": "ShareX/ShareX",
+      "name": "ShareX",
+      "arabic_desc": "تصوير الشاشة فيديو/صور/GIF ونسخ النصوص OCR مجاناً",
+      "english_desc": "Free screen capture, recording, GIF, and OCR tool for Windows."
+    },
+    {
+      "repo": "Genymobile/scrcpy",
+      "name": "scrcpy",
+      "arabic_desc": "عرض والتحكم بـ S26 Ultra على الكمبيوتر بسرعة 120fps عبر USB أو Wi-Fi",
+      "english_desc": "Display and control Android devices from PC at low latency."
+    },
+    {
+      "repo": "Stirling-Tools/Stirling-PDF",
+      "name": "Stirling-PDF",
+      "arabic_desc": "بديل Adobe Acrobat Pro — أكثر من 50 أداة PDF محلياً بدون رفع ملفاتك",
+      "english_desc": "Self-hosted/local #1 PDF toolkit with 50+ tools."
+    },
+    {
+      "repo": "upscayl/upscayl",
+      "name": "Upscayl",
+      "arabic_desc": "تكبير وتحسين جودة الصور حتى 4K/8K بالذكاء الاصطناعي — بديل Topaz Gigapixel",
+      "english_desc": "Open-source AI image upscaler for Windows/macOS/Linux."
+    },
+    {
+      "repo": "mifi/lossless-cut",
+      "name": "LosslessCut",
+      "arabic_desc": "قص ودمج الفيديوهات الضخمة في ثوانٍ بدون فقدان جودة",
+      "english_desc": "Lossless video/audio trimmer and merger."
+    },
+    {
+      "repo": "thewh1teagle/vibe",
+      "name": "Vibe",
+      "arabic_desc": "تفريغ الصوتيات والفيديوهات إلى نص بالعربي والإنجليزي أوفلاين عبر Whisper",
+      "english_desc": "Offline audio/video transcription supporting Arabic via Whisper."
+    },
+    {
+      "repo": "HandBrake/HandBrake",
+      "name": "HandBrake",
+      "arabic_desc": "ضغط فيديوهات 4K لتقليل حجمها 70% بنفس الجودة",
+      "english_desc": "Open-source video transcoder and compressor."
+    },
+    {
+      "repo": "ventoy/Ventoy",
+      "name": "Ventoy",
+      "arabic_desc": "فلاشة USB متعددة الأنظمة (Windows / Linux) بدون فورمات كل مرة",
+      "english_desc": "Bootable multi-ISO USB creator."
+    },
+    {
+      "repo": "n8n-io/n8n",
+      "name": "n8n",
+      "arabic_desc": "منصة أتمتة ذكية بالذكاء الاصطناعي — بديل Zapier / Make",
+      "english_desc": "Visual workflow automation platform with native AI nodes."
+    },
+    {
+      "repo": "open-webui/open-webui",
+      "name": "Open WebUI",
+      "arabic_desc": "واجهة شات ذكاء اصطناعي شبيهة بـ ChatGPT Plus",
+      "english_desc": "Self-hosted ChatGPT-style interface for Ollama and OpenAI APIs."
+    },
+    {
+      "repo": "toeverything/AFFiNE",
+      "name": "AFFiNE",
+      "arabic_desc": "بديل Notion و Miro للملاحظات والمشاريع والسبورة البيضاء",
+      "english_desc": "Privacy-first open-source Notion and Miro alternative."
+    },
+    {
+      "repo": "actualbudget/actual",
+      "name": "Actual Budget",
+      "arabic_desc": "نظام إدارة ميزانية شامل على الكمبيوتر — بديل YNAB",
+      "english_desc": "Local-first personal envelope budgeting app."
+    },
+    {
+      "repo": "paperless-ngx/paperless-ngx",
+      "name": "Paperless-ngx",
+      "arabic_desc": "أرشيف ذكي للفواتير والعقود والضمانات بالبحث النصي OCR",
+      "english_desc": "Self-hosted document scanner, OCR indexer, and archive."
+    },
+    {
+      "repo": "jellyfin/jellyfin",
+      "name": "Jellyfin",
+      "arabic_desc": "سيرفر أفلام ومسلسلات شخصي — بديل Plex Pass",
+      "english_desc": "Free personal media server alternative to Plex Pass."
     }
   ]
 }
