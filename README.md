@@ -2,7 +2,7 @@
 
 مجموعة منتقاة ومفحوصة تلقائياً من أفضل **تطبيقات أندرويد مفتوحة المصدر بدون إعلانات**، جاهزة للاستيراد بضغطة واحدة داخل **[Obtainium](https://github.com/ImranR98/Obtainium)** لتحديث كل برامجك مباشرة من GitHub، مع ملف اشتراكات أخبار وتقنية (**OPML**) جاهز لتطبيق **ReadYou**.
 
-- **آخر تحديث وفحص تلقائي (UTC):** `2026-12-27 09:32:20 UTC`
+- **آخر تحديث وفحص تلقائي (UTC):** `2026-12-27 09:33:04 UTC`
 - **إجمالي التطبيقات الجاهزة (بملفات APK نشطة):** `29`
 - **حزمة كل التطبيقات لـ Obtainium:** `https://raw.githubusercontent.com/pirlokhaled/my-foss-apps/main/obtainium/all-apps.txt`
 - **ملف الأخبار والتحديثات لـ ReadYou:** `https://raw.githubusercontent.com/pirlokhaled/my-foss-apps/main/feeds/khaled-rss.opml`
