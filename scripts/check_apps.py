@@ -95,7 +95,7 @@ def score_apk(name: str) -> tuple[int, int, str]:
     lower = name.lower()
     # Lower score is better.
     penalty = 0
-    if any(bad in lower for bad in ("debug", "androidtest", "unsigned", "unaligned")):
+    if any(bad in lower for bad in ("debug", "androidtest", "unsigned", "unaligned", "systemwebview", "webview")):
         penalty += 100
     if "fdroid" in lower or "f-droid" in lower:
         penalty += 10
@@ -274,6 +274,11 @@ def render_readme(
             )
         if not rows:
             continue
+        extra_note = (
+            "\n\n> **ملاحظة:** لتطبيق **OSS Document Scanner** (بديل CamScanner المجاني بدون علامة مائية)، يُحمَّل آخر إصدار أندرويد له مباشرة من **Google Play** أو **F-Droid**."
+            if cat_id == "power-tools"
+            else ""
+        )
         sections.append(
             f"""### {cat['title_ar']} (`{cat_id}`)
 
@@ -283,6 +288,7 @@ def render_readme(
 |---|---|---:|---:|---|
 """
             + "\n".join(rows)
+            + extra_note
         )
 
     all_sections = "\n\n---\n\n".join(sections)
@@ -308,6 +314,7 @@ def render_readme(
 ### طريقة استيراد كل التطبيقات في Obtainium (في 20 ثانية)
 1. افتح الرابط الخام للحزمة التي تريدها واحفظها كملف نصي (`.txt`) أو انسخ الروابط:
    - **الكل ({total_valid} تطبيق):** `{RAW_BASE}/obtainium/all-apps.txt`
+   - **التطبيقات العملية اليومية القوية (10 تطبيقات):** `{RAW_BASE}/obtainium/power-tools.txt`
    - **يوتيوب بدون إعلانات والميديا فقط:** `{RAW_BASE}/obtainium/youtube-and-media.txt`
    - **الأساسيات وحظر الإعلانات فقط:** `{RAW_BASE}/obtainium/essentials.txt`
    - **القرآن والذكاء الاصطناعي والألعاب فقط:** `{RAW_BASE}/obtainium/quran-ai-games.txt`

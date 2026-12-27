@@ -7,6 +7,83 @@
   },
   "categories": [
     {
+      "id": "power-tools",
+      "title_ar": "تطبيقات عملية يومية قوية (المفضلة)",
+      "title_en": "High-Utility Daily Power Tools",
+      "apps": [
+        {
+          "repo": "uazo/cromite",
+          "name": "Cromite",
+          "category": "power-tools",
+          "arabic_desc": "متصفح Chrome سريع بمانع إعلانات مدمج وحماية للخصوصية (اختر `arm64_ChromePublic.apk`)",
+          "english_desc": "Bromite fork browser based on Chromium with built-in ad blocking and privacy features."
+        },
+        {
+          "repo": "deniscerri/ytdlnis",
+          "name": "YTDLnis",
+          "category": "power-tools",
+          "arabic_desc": "أقوى وأحدث تطبيق لتحميل الفيديو والصوت من كل المنصات مع قص الفيديو وقوائم التشغيل",
+          "english_desc": "Full-featured yt-dlp video/audio downloader with trimming, playlists, and active updates."
+        },
+        {
+          "repo": "d4rken-org/sdmaid-se",
+          "name": "SD Maid SE",
+          "category": "power-tools",
+          "arabic_desc": "أقوى منظّف مساحة حقيقي لأندرويد لإزالة مخلفات التطبيقات المحذوفة والملفات المكررة",
+          "english_desc": "Thorough Android storage cleaner removing corpses, caches, and duplicate files."
+        },
+        {
+          "repo": "amir1376/ab-download-manager",
+          "name": "AB Download Manager",
+          "category": "power-tools",
+          "arabic_desc": "بديل IDM مجاني ومفتوح المصدر لتسريع تحميل الملفات الكبيرة",
+          "english_desc": "Fast open-source download manager alternative to IDM."
+        },
+        {
+          "repo": "nova-video-player/aos-AVP",
+          "name": "Nova Video Player",
+          "category": "power-tools",
+          "arabic_desc": "مشغل أفلام ومسلسلات بدون إعلانات مع تحميل الترجمة العربية تلقائياً",
+          "english_desc": "Ad-free movie and TV player with automatic subtitle downloads."
+        },
+        {
+          "repo": "anilbeesetti/nextplayer",
+          "name": "Next Player",
+          "category": "power-tools",
+          "arabic_desc": "مشغل فيديو محلي سريع ونظيف بدون إعلانات — بديل MX Player",
+          "english_desc": "Clean native open-source video player alternative to MX Player."
+        },
+        {
+          "repo": "beemdevelopment/Aegis",
+          "name": "Aegis Authenticator",
+          "category": "power-tools",
+          "arabic_desc": "أأمن تطبيق لمفاتيح التحقق الثنائي (2FA) مع نسخ احتياطي مشفّر",
+          "english_desc": "Secure open-source 2FA authenticator with encrypted backups."
+        },
+        {
+          "repo": "jameskokoska/Cashew",
+          "name": "Cashew",
+          "category": "power-tools",
+          "arabic_desc": "تطبيق متميز لإدارة المصاريف والميزانية بدون إعلانات",
+          "english_desc": "Clean budget and expense tracker app without ads."
+        },
+        {
+          "repo": "researchxxl/syncthing-android",
+          "name": "Syncthing-Fork",
+          "category": "power-tools",
+          "arabic_desc": "مزامنة تلقائية للصور والملفات بين الموبايل والكمبيوتر عبر الواي فاي بدون سحابة",
+          "english_desc": "Automatic peer-to-peer file and photo sync between phone and PC."
+        },
+        {
+          "repo": "proninyaroslav/libretorrent",
+          "name": "LibreTorrent",
+          "category": "power-tools",
+          "arabic_desc": "تطبيق تحميل ملفات تورنت مفتوح المصدر بدون إعلانات",
+          "english_desc": "Open-source ad-free BitTorrent client for Android."
+        }
+      ]
+    },
+    {
       "id": "youtube-and-media",
       "title_ar": "يوتيوب بدون إعلانات والموسيقى والميديا",
       "title_en": "Ad-Free YouTube, Music & Media",

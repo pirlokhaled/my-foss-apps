@@ -1,0 +1,10 @@
+https://github.com/uazo/cromite
+https://github.com/deniscerri/ytdlnis
+https://github.com/d4rken-org/sdmaid-se
+https://github.com/amir1376/ab-download-manager
+https://github.com/nova-video-player/aos-AVP
+https://github.com/anilbeesetti/nextplayer
+https://github.com/beemdevelopment/Aegis
+https://github.com/jameskokoska/Cashew
+https://github.com/researchxxl/syncthing-android
+https://github.com/proninyaroslav/libretorrent
