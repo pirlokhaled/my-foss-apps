@@ -1,0 +1,234 @@
+{
+  "installer": {
+    "repo": "ImranR98/Obtainium",
+    "name": "Obtainium",
+    "arabic_desc": "يحوّل GitHub لمتجر تطبيقات ويحدّث لك كل البرامج تلقائياً من المصدر الرسمي بدون إعلانات.",
+    "english_desc": "Get Android app updates straight from GitHub releases."
+  },
+  "categories": [
+    {
+      "id": "youtube-and-media",
+      "title_ar": "يوتيوب بدون إعلانات والموسيقى والميديا",
+      "title_en": "Ad-Free YouTube, Music & Media",
+      "apps": [
+        {
+          "repo": "InfinityLoop1308/PipePipe",
+          "name": "PipePipe",
+          "category": "youtube-and-media",
+          "arabic_desc": "يوتيوب بدون إعلانات + تخطي الإعلانات الداخلية (SponsorBlock) + تشغيل في الخلفية وإضافات",
+          "english_desc": "Ad-free YouTube client with SponsorBlock, background play, and plugins."
+        },
+        {
+          "repo": "ReVanced/revanced-manager",
+          "name": "ReVanced Manager",
+          "category": "youtube-and-media",
+          "arabic_desc": "تعديل تطبيق يوتيوب الرسمي لإزالة الإعلانات وتشغيله في الخلفية بحسابك في جوجل",
+          "english_desc": "Patch the official YouTube app to remove ads and enable background play."
+        },
+        {
+          "repo": "libre-tube/LibreTube",
+          "name": "LibreTube",
+          "category": "youtube-and-media",
+          "arabic_desc": "واجهة يوتيوب حديثة ومجانية بدون إعلانات وبدون حاجة لحساب جوجل",
+          "english_desc": "Modern privacy-friendly YouTube frontend without ads or Google login."
+        },
+        {
+          "repo": "TeamNewPipe/NewPipe",
+          "name": "NewPipe",
+          "category": "youtube-and-media",
+          "arabic_desc": "مشغل يوتيوب خفيف جداً بدون إعلانات ومع تحميل مباشر للفيديو والصوت",
+          "english_desc": "Lightweight ad-free YouTube streaming client with downloads."
+        },
+        {
+          "repo": "yuliskov/SmartTube",
+          "name": "SmartTube",
+          "category": "youtube-and-media",
+          "arabic_desc": "يوتيوب بدون إعلانات مخصص لشاشات Android TV و TV Box",
+          "english_desc": "Ad-free YouTube client designed for Android TV."
+        },
+        {
+          "repo": "MetrolistGroup/Metrolist",
+          "name": "Metrolist",
+          "category": "youtube-and-media",
+          "arabic_desc": "موسيقى مجانية من YouTube Music بدون إعلانات ومع تحميل أوفلاين",
+          "english_desc": "Material You YouTube Music client with offline caching and zero ads."
+        },
+        {
+          "repo": "maxrave-dev/SimpMusic",
+          "name": "SimpMusic",
+          "category": "youtube-and-media",
+          "arabic_desc": "مشغل موسيقى أنيق بدون إعلانات مع كلمات الأغاني (Lyrics) المتزامنة",
+          "english_desc": "Sleek ad-free music player backed by YouTube Music with synced lyrics."
+        },
+        {
+          "repo": "JunkFood02/Seal",
+          "name": "Seal",
+          "category": "youtube-and-media",
+          "arabic_desc": "تحميل الفيديو والصوت من كل المنصات (مضاف ليبقى محدّثاً تلقائياً عندك)",
+          "english_desc": "Video/audio downloader based on yt-dlp (included for auto-updates)."
+        },
+        {
+          "repo": "recloudstream/cloudstream",
+          "name": "CloudStream",
+          "category": "youtube-and-media",
+          "arabic_desc": "مشغل وسائط مفتوح المصدر يدعم مستودعات الإضافات (Extensions)",
+          "english_desc": "Open-source media streaming app powered by extension repositories."
+        },
+        {
+          "repo": "mihonapp/mihon",
+          "name": "Mihon",
+          "category": "youtube-and-media",
+          "arabic_desc": "قارئ مانجا وكوميكس مفتوح المصدر مع دعم الإضافات",
+          "english_desc": "Open-source manga and comic reader with extension support."
+        }
+      ]
+    },
+    {
+      "id": "essentials",
+      "title_ar": "الأساسيات والخصوصية وحظر الإعلانات",
+      "title_en": "Essentials, Privacy & Ad-Blocking",
+      "apps": [
+        {
+          "repo": "hiddify/hiddify-app",
+          "name": "Hiddify",
+          "category": "essentials",
+          "arabic_desc": "تطبيق الـ VPN السريع بدون إعلانات (يتكامل مع اشتراكك السريع)",
+          "english_desc": "Fast ad-free VPN/proxy client built on sing-box."
+        },
+        {
+          "repo": "AdAway/AdAway",
+          "name": "AdAway",
+          "category": "essentials",
+          "arabic_desc": "حظر الإعلانات على مستوى النظام مع قوائم حظر مخصصة",
+          "english_desc": "Open-source system-wide ad blocker for Android."
+        },
+        {
+          "repo": "celzero/rethink-app",
+          "name": "RethinkDNS",
+          "category": "essentials",
+          "arabic_desc": "جدار حماية + حظر إعلانات + DNS مشفر ومراقبة اتصالات التطبيقات",
+          "english_desc": "Firewall, DNS blocker, DoH/DNSCrypt client, and WireGuard proxifier."
+        },
+        {
+          "repo": "ReadYouApp/ReadYou",
+          "name": "ReadYou",
+          "category": "essentials",
+          "arabic_desc": "قارئ الأخبار والمقالات RSS بتصميم Material You (جاهز لملف OPML المرفق)",
+          "english_desc": "Clean Material You RSS reader ready for the bundled OPML feeds."
+        },
+        {
+          "repo": "localsend/localsend",
+          "name": "LocalSend",
+          "category": "essentials",
+          "arabic_desc": "نقل الملفات بسرعة فائقة بين الموبايل والكمبيوتر والآيفون — بديل AirDrop",
+          "english_desc": "Cross-platform local file sharing alternative to AirDrop."
+        },
+        {
+          "repo": "T8RIN/ImageToolbox",
+          "name": "Image Toolbox",
+          "category": "essentials",
+          "arabic_desc": "استوديو متكامل لتعديل الصور، إزالة الخلفية، OCR، ضغط و PDF بدون إعلانات",
+          "english_desc": "All-in-one image editor, background remover, OCR, compressor, and PDF tool."
+        },
+        {
+          "repo": "deckerst/aves",
+          "name": "Aves",
+          "category": "essentials",
+          "arabic_desc": "معرض صور وفيديوهات ذكي وسريع بدون إعلانات مع قراءة بيانات الصور",
+          "english_desc": "Fast ad-free gallery and metadata explorer."
+        },
+        {
+          "repo": "zhanghai/MaterialFiles",
+          "name": "Material Files",
+          "category": "essentials",
+          "arabic_desc": "مدير ملفات أنيق وسريع ومفتوح المصدر مع دعم FTP و SFTP و SMB",
+          "english_desc": "Clean Material Design open-source file manager."
+        },
+        {
+          "repo": "HeliBorg/HeliBoard",
+          "name": "HeliBoard",
+          "category": "essentials",
+          "arabic_desc": "لوحة مفاتيح سريعة بخصوصية عالية تدعم العربية والتخصيص الكامل",
+          "english_desc": "Privacy-focused customizable keyboard with Arabic support."
+        },
+        {
+          "repo": "breezy-weather/breezy-weather",
+          "name": "Breezy Weather",
+          "category": "essentials",
+          "arabic_desc": "تطبيق طقس مفتوح المصدر بأكثر من 50 مصدراً وتصميم رائع",
+          "english_desc": "Feature-rich open-source weather app with 50+ data sources."
+        },
+        {
+          "repo": "Kunzisoft/KeePassDX",
+          "name": "KeePassDX",
+          "category": "essentials",
+          "arabic_desc": "خزنة مشفرة لحفظ كلمات المرور محلياً بأمان كامل",
+          "english_desc": "Encrypted offline password manager supporting KeePass format."
+        },
+        {
+          "repo": "rustdesk/rustdesk",
+          "name": "RustDesk",
+          "category": "essentials",
+          "arabic_desc": "التحكم في الكمبيوتر عن بُعد مجاناً — بديل TeamViewer / AnyDesk",
+          "english_desc": "Open-source remote desktop alternative to TeamViewer and AnyDesk."
+        },
+        {
+          "repo": "RikkaApps/Shizuku",
+          "name": "Shizuku",
+          "category": "essentials",
+          "arabic_desc": "صلاحيات متقدمة للتطبيقات بدون روت (مطلوب لـ Canta)",
+          "english_desc": "Grant system API access to apps via ADB without root."
+        },
+        {
+          "repo": "samolego/Canta",
+          "name": "Canta",
+          "category": "essentials",
+          "arabic_desc": "حذف تطبيقات النظام المزعجة بدون روت عبر Shizuku",
+          "english_desc": "Safely debloat and uninstall system apps without root using Shizuku."
+        }
+      ]
+    },
+    {
+      "id": "quran-ai-games",
+      "title_ar": "القرآن الكريم والذكاء الاصطناعي والألعاب",
+      "title_en": "Quran, AI & Open-Source Games",
+      "apps": [
+        {
+          "repo": "quran/quran_android",
+          "name": "Quran Android",
+          "category": "quran-ai-games",
+          "arabic_desc": "تطبيق القرآن الكريم من Quran.com مفتوح المصدر وبدون أي إعلانات",
+          "english_desc": "Official open-source Quran.com reading and recitation app."
+        },
+        {
+          "repo": "a-ghorbani/pocketpal-ai",
+          "name": "PocketPal AI",
+          "category": "quran-ai-games",
+          "arabic_desc": "تشغيل نماذج ذكاء اصطناعي محلياً على الهاتف بدون إنترنت",
+          "english_desc": "Run local open-weight LLMs directly on your phone offline."
+        },
+        {
+          "repo": "rikkahub/rikkahub",
+          "name": "RikkaHub",
+          "category": "quran-ai-games",
+          "arabic_desc": "تطبيق محادثة ذكاء اصطناعي يدعم عدة مزودين مثل Gemini و OpenAI",
+          "english_desc": "Android AI chat client supporting multiple LLM providers."
+        },
+        {
+          "repo": "yairm210/Unciv",
+          "name": "Unciv",
+          "category": "quran-ai-games",
+          "arabic_desc": "لعبة استراتيجية كاملة مجانية ومفتوحة المصدر — نسخة من Civilization V",
+          "english_desc": "Open-source Civilization V remake for Android and desktop."
+        },
+        {
+          "repo": "00-Evan/shattered-pixel-dungeon",
+          "name": "Shattered Pixel Dungeon",
+          "category": "quran-ai-games",
+          "arabic_desc": "لعبة مغامرات مفتوحة المصدر شهيرة بدون إعلانات أو مشتريات داخلية",
+          "english_desc": "Popular ad-free roguelike dungeon crawler."
+        }
+      ]
+    }
+  ]
+}

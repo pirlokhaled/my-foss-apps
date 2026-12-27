@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>Khaled RSS Feeds — ReadYou</title>
+  </head>
+  <body>
+    <outline text="أخبار وتقنية عربية (Arabic Tech &amp; News)" title="أخبار وتقنية عربية (Arabic Tech &amp; News)">
+      <outline type="rss" text="الجزيرة نت" title="الجزيرة نت" xmlUrl="https://www.aljazeera.net/aljazeerarss/a7c186be-1baa-4bd4-9d80-a84db769f779/73d0e1b4-532f-45ef-b135-bfdff8b8cab9" htmlUrl="https://www.aljazeera.net"/>
+      <outline type="rss" text="BBC عربي" title="BBC عربي" xmlUrl="https://feeds.bbci.co.uk/arabic/rss.xml" htmlUrl="https://www.bbc.com/arabic"/>
+      <outline type="rss" text="عالم التقنية" title="عالم التقنية" xmlUrl="https://www.tech-wd.com/wd/feed/" htmlUrl="https://www.tech-wd.com/wd/"/>
+      <outline type="rss" text="البوابة العربية للأخبار التقنية" title="البوابة العربية للأخبار التقنية" xmlUrl="https://aitnews.com/feed/" htmlUrl="https://aitnews.com"/>
+      <outline type="rss" text="أراجيك تك" title="أراجيك تك" xmlUrl="https://www.arageek.com/tech/feed" htmlUrl="https://www.arageek.com/tech"/>
+    </outline>
+    <outline text="الذكاء الاصطناعي والتقنية العالمية (Global Tech &amp; AI)" title="الذكاء الاصطناعي والتقنية العالمية (Global Tech &amp; AI)">
+      <outline type="rss" text="Hacker News Best" title="Hacker News Best" xmlUrl="https://hnrss.org/best" htmlUrl="https://news.ycombinator.com/best"/>
+      <outline type="rss" text="The Verge" title="The Verge" xmlUrl="https://www.theverge.com/rss/index.xml" htmlUrl="https://www.theverge.com"/>
+      <outline type="rss" text="Ars Technica" title="Ars Technica" xmlUrl="https://feeds.arstechnica.com/arstechnica/index" htmlUrl="https://arstechnica.com"/>
+      <outline type="rss" text="Android Police" title="Android Police" xmlUrl="https://www.androidpolice.com/feed/" htmlUrl="https://www.androidpolice.com"/>
+      <outline type="rss" text="GitHub Blog" title="GitHub Blog" xmlUrl="https://github.blog/feed/" htmlUrl="https://github.blog"/>
+      <outline type="rss" text="Google DeepMind Blog" title="Google DeepMind Blog" xmlUrl="https://deepmind.google/blog/rss.xml" htmlUrl="https://deepmind.google/blog/"/>
+    </outline>
+    <outline text="تحديثات أهم التطبيقات مفتوحة المصدر (App Releases)" title="تحديثات أهم التطبيقات مفتوحة المصدر (App Releases)">
+      <outline type="rss" text="Hiddify Releases" title="Hiddify Releases" xmlUrl="https://github.com/hiddify/hiddify-app/releases.atom" htmlUrl="https://github.com/hiddify/hiddify-app/releases"/>
+      <outline type="rss" text="Obtainium Releases" title="Obtainium Releases" xmlUrl="https://github.com/ImranR98/Obtainium/releases.atom" htmlUrl="https://github.com/ImranR98/Obtainium/releases"/>
+      <outline type="rss" text="PipePipe Releases" title="PipePipe Releases" xmlUrl="https://github.com/InfinityLoop1308/PipePipe/releases.atom" htmlUrl="https://github.com/InfinityLoop1308/PipePipe/releases"/>
+      <outline type="rss" text="Seal Releases" title="Seal Releases" xmlUrl="https://github.com/JunkFood02/Seal/releases.atom" htmlUrl="https://github.com/JunkFood02/Seal/releases"/>
+      <outline type="rss" text="LocalSend Releases" title="LocalSend Releases" xmlUrl="https://github.com/localsend/localsend/releases.atom" htmlUrl="https://github.com/localsend/localsend/releases"/>
+      <outline type="rss" text="ImageToolbox Releases" title="ImageToolbox Releases" xmlUrl="https://github.com/T8RIN/ImageToolbox/releases.atom" htmlUrl="https://github.com/T8RIN/ImageToolbox/releases"/>
+    </outline>
+  </body>
+</opml>

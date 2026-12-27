@@ -1,0 +1,5 @@
+https://github.com/quran/quran_android
+https://github.com/a-ghorbani/pocketpal-ai
+https://github.com/rikkahub/rikkahub
+https://github.com/yairm210/Unciv
+https://github.com/00-Evan/shattered-pixel-dungeon
